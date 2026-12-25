@@ -55,8 +55,14 @@ ESP32-WROOM-32 asosidagi Wi-Fi penetration testing vositasi — **faqat o‘quv 
 ### 📊 GitHub statistikam / GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=t7394133-sudo&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=34d399&text_color=c9d1d9" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=t7394133-sudo&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9" alt="Top languages" height="165">
+  <img src="images/stats-card.png" alt="GitHub stats — Tohirbek" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/t7394133-sudo/esp32wifijammer?style=for-the-badge&label=Stars&color=22d3ee&logo=github&logoColor=white" alt="Stars">
+  <img src="https://img.shields.io/github/v/release/t7394133-sudo/esp32wifijammer?style=for-the-badge&label=Release&color=34d399&logo=github&logoColor=white" alt="Release">
+  <img src="https://img.shields.io/github/last-commit/t7394133-sudo/esp32wifijammer?style=for-the-badge&label=Last%20commit&color=58a6ff&logo=github&logoColor=white" alt="Last commit">
+  <img src="https://img.shields.io/github/followers/t7394133-sudo?style=for-the-badge&label=Followers&color=a78bfa&logo=github&logoColor=white" alt="Followers">
 </p>
 
 ---
